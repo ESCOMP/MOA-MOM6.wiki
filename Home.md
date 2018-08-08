@@ -16,7 +16,7 @@ EMC creates baseline using NEMS from this to check bit-for-bit later.
 
 ***
 **Step 3:**  NCAR makes branch off of dev/master  in “MOA fork” in branch “NCARcap”  & puts it’s cap into this branch (DONE).   
-NCAR creates their own baseline from this fork using CMEPS.
+NCAR creates their own baseline from this fork using CMEPS. (DONE)
  
 **(August 8, 2018)**
 
