@@ -27,6 +27,8 @@ If no EMC, add updates to the “NCARcap” branch and after it works in both NE
 
 **(August 16, 2018)**
 
+_Status:_  Code compiles after adding extra ifdefs and removing a part of duplicated code.  However, the code still does not run.  Jiande is going section-by-section looking at the diff's to determine what the issue might be. 
+
 ***
 **Step 5:**   EMC pulls dev/master into “EMCcap” branch in the MOA fork.   Checks for bit-for-bit results with step 2 .
 
@@ -49,7 +51,13 @@ If no EMC, add updates to the “NCARcap” branch and after it works in both NE
 
 ***
 
-**Step 9:** Pull request to GFDL (and then back to the NCAR and EMC respective forks) 
+**Step 9:** 
+Confirm all MOM6 code standards are met and that the mom cap and associated modules fully documented with Doxygen.  We need to make sure all the functions have Doxygen and the big section at the beginning is accurate, e.g., for the list of import/export fields, their standard names, and any special conversions applied to fields, etc.   We should note any remaining differences between CESM and NEMS (with ifdefs) as well. 
+(Start **September 4, 2018** or anytime after code has been unified)
+
+***
+
+**Step 10:** Pull request to GFDL (and then back to the NCAR and EMC respective forks) 
 
 **(ASAP!)**.  
 
