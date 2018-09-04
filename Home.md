@@ -28,6 +28,8 @@ If no EMC, add updates to the “NCARcap” branch and after it works in both NE
 **(August 16, 2018)**
 
 _Status:_  Code compiles after adding extra ifdefs and removing a part of duplicated code.  However, the code still does not run.  Jiande is going section-by-section looking at the diff's to determine what the issue might be. 
+Status:   EMC has pushed updates (Aug 9) to NCARcap so that the cap will compile within NEMS.  We are still working to have the NCARcap branch to run successfully within NEMS. 
+Status Sept 4: NCARcap now works in NEMS, but issues with the rotation angle have come up as well as whether or not the ocean_init_sfc routine should be used.  
 
 ***
 **Step 5:**   EMC pulls dev/master into “EMCcap” branch in the MOA fork.   Checks for bit-for-bit results with step 2 .
